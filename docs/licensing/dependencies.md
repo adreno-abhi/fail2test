@@ -1,6 +1,6 @@
 # Locked dependency licenses
 
-Generated from `uv.lock` and distribution metadata on 2026-11-23.
+Generated from `uv.lock` and distribution metadata on 2026-12-04.
 See [scope and exceptions](../../THIRD_PARTY_NOTICES.md). Empty groups mean transitive;
 the lockfile graph determines which extras/platforms actually install a package.
 
@@ -15,7 +15,7 @@ the lockfile graph determines which extras/platforms actually install a package.
 | [charset-normalizer](https://pypi.org/project/charset-normalizer/3.5.2/) | 3.5.2 | MIT | transitive |
 | [click](https://pypi.org/project/click/8.5.0/) | 8.5.0 | BSD-3-Clause | transitive |
 | [colorama](https://pypi.org/project/colorama/0.4.6/) | 0.4.6 | License :: OSI Approved :: BSD License | transitive |
-| [coverage](https://pypi.org/project/coverage/7.17.3/) | 7.17.3 | Apache-2.0 | development:dev |
+| [coverage](https://pypi.org/project/coverage/7.17.5/) | 7.17.5 | Apache-2.0 | development:dev |
 | [distro](https://pypi.org/project/distro/1.9.0/) | 1.9.0 | Apache License, Version 2.0 | transitive |
 | [ghp-import](https://pypi.org/project/ghp-import/2.1.0/) | 2.1.0 | Apache Software License | transitive |
 | [greenlet](https://pypi.org/project/greenlet/3.5.6/) | 3.5.6 | MIT AND PSF-2.0 | transitive |
@@ -25,7 +25,7 @@ the lockfile graph determines which extras/platforms actually install a package.
 | [httpx](https://pypi.org/project/httpx/0.28.1/) | 0.28.1 | BSD-3-Clause | transitive |
 | [httpx2](https://pypi.org/project/httpx2/2.16.0/) | 2.16.0 | BSD-3-Clause | transitive |
 | [httpx2-jsfetch](https://pypi.org/project/httpx2-jsfetch/1.0/) | 1.0 | BSD-3-Clause | transitive |
-| [hypothesis](https://pypi.org/project/hypothesis/6.170.16/) | 6.170.16 | MPL-2.0 | development:dev |
+| [hypothesis](https://pypi.org/project/hypothesis/6.170.17/) | 6.170.17 | MPL-2.0 | development:dev |
 | [idna](https://pypi.org/project/idna/3.20/) | 3.20 | BSD-3-Clause | transitive |
 | [iniconfig](https://pypi.org/project/iniconfig/2.3.1/) | 2.3.1 | MIT | transitive |
 | [jinja2](https://pypi.org/project/jinja2/3.1.6/) | 3.1.6 | License :: OSI Approved :: BSD License | transitive |
@@ -33,7 +33,7 @@ the lockfile graph determines which extras/platforms actually install a package.
 | [jsonpointer](https://pypi.org/project/jsonpointer/3.5/) | 3.5 | Modified BSD License | transitive |
 | [jsonschema](https://pypi.org/project/jsonschema/4.26.0/) | 4.26.0 | MIT | development:dev |
 | [jsonschema-specifications](https://pypi.org/project/jsonschema-specifications/2025.9.1/) | 2025.9.1 | MIT | transitive |
-| [langchain-core](https://pypi.org/project/langchain-core/1.8.4/) | 1.8.4 | MIT | extra:langgraph |
+| [langchain-core](https://pypi.org/project/langchain-core/1.8.5/) | 1.8.5 | MIT | extra:langgraph |
 | [langchain-protocol](https://pypi.org/project/langchain-protocol/0.0.22/) | 0.0.22 | MIT | transitive |
 | [langgraph](https://pypi.org/project/langgraph/1.2.24/) | 1.2.24 | MIT | extra:langgraph |
 | [langgraph-checkpoint](https://pypi.org/project/langgraph-checkpoint/4.3.0/) | 4.3.0 | MIT | transitive |
@@ -63,7 +63,7 @@ the lockfile graph determines which extras/platforms actually install a package.
 | [pytest](https://pypi.org/project/pytest/9.2.0/) | 9.2.0 | MIT | extra:pytest, development:dev |
 | [pytest-cov](https://pypi.org/project/pytest-cov/7.1.0/) | 7.1.0 | MIT | development:dev |
 | [python-dateutil](https://pypi.org/project/python-dateutil/3.0.0/) | 3.0.0 | Dual License | transitive |
-| [pyyaml](https://pypi.org/project/pyyaml/6.0.3/) | 6.0.3 | MIT | development:dev |
+| [pyyaml](https://pypi.org/project/pyyaml/6.0.4/) | 6.0.4 | MIT | development:dev |
 | [pyyaml-env-tag](https://pypi.org/project/pyyaml-env-tag/1.1/) | 1.1 | MIT | transitive |
 | [referencing](https://pypi.org/project/referencing/0.37.0/) | 0.37.0 | MIT | transitive |
 | [requests](https://pypi.org/project/requests/2.34.2/) | 2.34.2 | Apache-2.0 | transitive |
@@ -78,7 +78,7 @@ the lockfile graph determines which extras/platforms actually install a package.
 | [sortedcontainers](https://pypi.org/project/sortedcontainers/2.4.0/) | 2.4.0 | Apache 2.0 | transitive |
 | [tenacity](https://pypi.org/project/tenacity/9.2.1/) | 9.2.1 | Apache-2.0 | transitive |
 | [truststore](https://pypi.org/project/truststore/0.10.5/) | 0.10.5 | MIT | transitive |
-| [typer](https://pypi.org/project/typer/0.29.2/) | 0.29.2 | MIT | runtime |
+| [typer](https://pypi.org/project/typer/0.29.3/) | 0.29.3 | MIT | runtime |
 | [typing-extensions](https://pypi.org/project/typing-extensions/4.16.0/) | 4.16.0 | PSF-2.0 | transitive |
 | [typing-inspection](https://pypi.org/project/typing-inspection/0.4.4/) | 0.4.4 | MIT | transitive |
 | [tzdata](https://pypi.org/project/tzdata/2026.5/) | 2026.5 | Apache-2.0 | transitive |

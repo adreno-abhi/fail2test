@@ -1,8 +1,8 @@
 {
   "inventory_version": 1,
-  "review_date": "2026-11-23",
+  "review_date": "2026-12-08",
   "environment": "Windows, Python 3.13.5, all extras/groups",
-  "lock_sha256": "d437b4a0872d05f86c030ad5b76e7dab390059e0c6ff15e47dfb35b34449ab7a",
+  "lock_sha256": "41ed5b1e8f59f87becb6aa7ed694611bec6da7151359162fe4fb5bda9d4994f4",
   "scope": "All locked third-party Python packages; no legal clearance or vulnerability scan",
   "packages": [
     {
@@ -170,26 +170,26 @@
     },
     {
       "name": "coverage",
-      "version": "7.17.3",
+      "version": "7.18.0",
       "direct_groups": [
         "development:dev"
       ],
-      "project_url": "https://pypi.org/project/coverage/7.17.3/",
+      "project_url": "https://pypi.org/project/coverage/7.18.0/",
       "license_expression": null,
       "license_declaration": "Apache-2.0",
       "license_classifiers": [],
       "evidence": "Installed distribution metadata and license-file hashes",
       "license_files": [
         {
-          "path": "coverage-7.17.3.dist-info/licenses/LICENSE.txt",
+          "path": "coverage-7.18.0.dist-info/licenses/LICENSE.txt",
           "sha256": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549"
         },
         {
-          "path": "coverage-7.17.3.dist-info/licenses/NOTICE.txt",
+          "path": "coverage-7.18.0.dist-info/licenses/NOTICE.txt",
           "sha256": "445e6e7876ff25ff16254af9ba7cb38939b108bad08034ab7742334473ad0e34"
         }
       ],
-      "metadata_sha256": "ac6938a9d5c0b269d71e8bb739da11ef9fabf4f25f944b4d9cd5025d4873354c"
+      "metadata_sha256": "ee7dccda8ab02eabee8d67716de3043a8845083d12c5cd89d7d83315a2c4d23e"
     },
     {
       "name": "distro",
@@ -358,22 +358,22 @@
     },
     {
       "name": "hypothesis",
-      "version": "6.170.16",
+      "version": "6.170.28",
       "direct_groups": [
         "development:dev"
       ],
-      "project_url": "https://pypi.org/project/hypothesis/6.170.16/",
+      "project_url": "https://pypi.org/project/hypothesis/6.170.28/",
       "license_expression": "MPL-2.0",
       "license_declaration": null,
       "license_classifiers": [],
       "evidence": "Installed distribution metadata and license-file hashes",
       "license_files": [
         {
-          "path": "hypothesis-6.170.16.dist-info/licenses/LICENSE.txt",
+          "path": "hypothesis-6.170.28.dist-info/licenses/LICENSE.txt",
           "sha256": "ac89037bac63550644dce8cf32c6765e5fab9dc1a1ce94b89f8a805f341a6750"
         }
       ],
-      "metadata_sha256": "bf82a888df759b61fd3d81aa8091f57b20fbc49a9e668078fc2949e0450699eb"
+      "metadata_sha256": "d2cdcc77165742b6358835f6eb568094e46e63ac492d529a0312eee6eac156bf"
     },
     {
       "name": "idna",
@@ -502,11 +502,11 @@
     },
     {
       "name": "langchain-core",
-      "version": "1.8.4",
+      "version": "1.9.0",
       "direct_groups": [
         "extra:langgraph"
       ],
-      "project_url": "https://pypi.org/project/langchain-core/1.8.4/",
+      "project_url": "https://pypi.org/project/langchain-core/1.9.0/",
       "license_expression": null,
       "license_declaration": "MIT",
       "license_classifiers": [
@@ -515,11 +515,11 @@
       "evidence": "Installed distribution metadata and license-file hashes",
       "license_files": [
         {
-          "path": "langchain_core-1.8.4.dist-info/licenses/LICENSE",
+          "path": "langchain_core-1.9.0.dist-info/licenses/LICENSE",
           "sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478"
         }
       ],
-      "metadata_sha256": "ec5bb344da5c11d6bb1ad987e439da941e6b5a658e1bb7fb09a51d0fe10fc711"
+      "metadata_sha256": "7e5277fa930e0df6b3e9e73c12ad800cb21a42f3a2b315bc080c6171c1d25963"
     },
     {
       "name": "langchain-protocol",
@@ -542,22 +542,22 @@
     },
     {
       "name": "langgraph",
-      "version": "1.2.24",
+      "version": "1.2.25",
       "direct_groups": [
         "extra:langgraph"
       ],
-      "project_url": "https://pypi.org/project/langgraph/1.2.24/",
+      "project_url": "https://pypi.org/project/langgraph/1.2.25/",
       "license_expression": "MIT",
       "license_declaration": null,
       "license_classifiers": [],
       "evidence": "Installed distribution metadata and license-file hashes",
       "license_files": [
         {
-          "path": "langgraph-1.2.24.dist-info/licenses/LICENSE",
+          "path": "langgraph-1.2.25.dist-info/licenses/LICENSE",
           "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
         }
       ],
-      "metadata_sha256": "71dff603384ea28305f32fefbe2aca7b9dea48e0cf9648c09a088fb24b38ae0a"
+      "metadata_sha256": "961892e6b011a14d6277ef8e6e393e6895f1f7504aa82db433c7e9f64866b05f"
     },
     {
       "name": "langgraph-checkpoint",
@@ -943,18 +943,18 @@
     },
     {
       "name": "playwright",
-      "version": "1.65.2",
+      "version": "1.65.3",
       "direct_groups": [
         "development:browser"
       ],
-      "project_url": "https://pypi.org/project/playwright/1.65.2/",
+      "project_url": "https://pypi.org/project/playwright/1.65.3/",
       "license_expression": "Apache-2.0",
       "license_declaration": null,
       "license_classifiers": [],
       "evidence": "Installed distribution metadata and license-file hashes",
       "license_files": [
         {
-          "path": "playwright-1.65.2.dist-info/licenses/LICENSE",
+          "path": "playwright-1.65.3.dist-info/licenses/LICENSE",
           "sha256": "7fab1461b41970ff376f1c9303a637076bfaaeb71cd12dd3a1c44aaf59a1a2b9"
         },
         {
@@ -970,7 +970,7 @@
           "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
         }
       ],
-      "metadata_sha256": "8878cdd1be854b1061e8390a82bd13357f2c74ed142973044dfb09038ba12612"
+      "metadata_sha256": "62bfcebe4b6087d674e40ebb33eb5a2327774eb6eab1f340a486b448ba5ca831"
     },
     {
       "name": "pluggy",
@@ -1107,11 +1107,11 @@
     },
     {
       "name": "pyyaml",
-      "version": "6.0.3",
+      "version": "6.0.4",
       "direct_groups": [
         "development:dev"
       ],
-      "project_url": "https://pypi.org/project/pyyaml/6.0.3/",
+      "project_url": "https://pypi.org/project/pyyaml/6.0.4/",
       "license_expression": null,
       "license_declaration": "MIT",
       "license_classifiers": [
@@ -1120,11 +1120,11 @@
       "evidence": "Installed distribution metadata and license-file hashes",
       "license_files": [
         {
-          "path": "pyyaml-6.0.3.dist-info/licenses/LICENSE",
+          "path": "pyyaml-6.0.4.dist-info/licenses/LICENSE",
           "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
         }
       ],
-      "metadata_sha256": "03c3b415ed38d09faedc49360e930769b40c58f68585e6de00e2e4916a858d34"
+      "metadata_sha256": "ad52ca347a4edcd0d4e10b51cd2e6e7107842313fa10c9206a70ce44ed65a760"
     },
     {
       "name": "pyyaml-env-tag",
@@ -1399,18 +1399,18 @@
     },
     {
       "name": "typer",
-      "version": "0.29.2",
+      "version": "0.29.3",
       "direct_groups": [
         "runtime"
       ],
-      "project_url": "https://pypi.org/project/typer/0.29.2/",
+      "project_url": "https://pypi.org/project/typer/0.29.3/",
       "license_expression": "MIT",
       "license_declaration": null,
       "license_classifiers": [],
       "evidence": "Installed distribution metadata and license-file hashes",
       "license_files": [
         {
-          "path": "typer-0.29.2.dist-info/licenses/LICENSE",
+          "path": "typer-0.29.3.dist-info/licenses/LICENSE",
           "sha256": "58992cebcf8dfb6e40c4e2112ed12126c243666dca3912a3d78b7ecac4859d49"
         },
         {
@@ -1418,7 +1418,7 @@
           "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
         }
       ],
-      "metadata_sha256": "e6df68329422d6941e7c931d8155fb7b2b9313f1f99af764abe0439b71cdfe47"
+      "metadata_sha256": "bb68a603af045fc494ee1855f2ff8bddadcfe5ee950ecc80695400b8adf74201"
     },
     {
       "name": "typing-extensions",
